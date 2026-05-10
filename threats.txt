@@ -1,0 +1,98 @@
+╔══════════════════════════════════════════╗
+║        THREAT ANALYSIS REPORT            ║
+║  Date : 2026-05-10 15:30:52              ║
+╚══════════════════════════════════════════╝
+
+┌──────────────────────────────────────────┐
+│         BRUTE FORCE ATTACKS              │
+└──────────────────────────────────────────┘
+  [MEDIUM] IP: 45.33.32.156
+           Attempts : 9 failed logins
+           Severity : Medium - Suspicious Activity
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP: 203.0.113.42
+           Attempts : 6 failed logins
+           Severity : Medium - Suspicious Activity
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP: 10.0.0.5
+           Attempts : 5 failed logins
+           Severity : Medium - Suspicious Activity
+           Action   : Monitor and Investigate
+
+  [LOW]    IP: 172.16.0.5
+           Attempts : 2 failed logins
+           Severity : Low - Possible Mistake
+           Action   : Log and Watch
+
+┌──────────────────────────────────────────┐
+│         ODD HOURS LOGINS                 │
+└──────────────────────────────────────────┘
+  [MEDIUM] IP:  45.33.32.156 
+           Time     : 01:15:33
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP:  203.0.113.42 
+           Time     : 02:30:45
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP:  192.168.1.10 
+           Time     : 03:15:00
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP:  10.0.0.5 
+           Time     : 04:45:22
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP:  45.33.32.156 
+           Time     : 00:30:11
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+  [MEDIUM] IP:  192.168.1.15 
+           Time     : 02:15:44
+           Severity : Medium - Login at unusual hour
+           Action   : Monitor and Investigate
+
+┌──────────────────────────────────────────┐
+│         RECONNAISSANCE ACTIVITY          │
+└──────────────────────────────────────────┘
+  [HIGH]   IP: 203.0.113.42
+           Requests : 75 requests to sensitive pages
+           Severity : High - Active Reconnaissance
+           Action   : Block this IP immediately
+
+  [HIGH]   IP: 192.168.1.10
+           Requests : 63 requests to sensitive pages
+           Severity : High - Active Reconnaissance
+           Action   : Block this IP immediately
+
+  [HIGH]   IP: 10.0.0.5
+           Requests : 59 requests to sensitive pages
+           Severity : High - Active Reconnaissance
+           Action   : Block this IP immediately
+
+  [HIGH]   IP: 192.168.1.15
+           Requests : 57 requests to sensitive pages
+           Severity : High - Active Reconnaissance
+           Action   : Block this IP immediately
+
+  [HIGH]   IP: 45.33.32.156
+           Requests : 53 requests to sensitive pages
+           Severity : High - Active Reconnaissance
+           Action   : Block this IP immediately
+
+
+╔══════════════════════════════════════════╗
+║               SUMMARY                    ║
+╠══════════════════════════════════════════╣
+║  Total Threats Detected                  ║
+║  HIGH   : 5                              ║
+║  MEDIUM : 9                              ║
+║  LOW    : 1                              ║
+╚══════════════════════════════════════════╝

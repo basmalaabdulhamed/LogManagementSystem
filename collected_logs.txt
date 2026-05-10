@@ -1,0 +1,1226 @@
+2026-05-02 16:00:54 | FAILED_LOGIN  | 45.33.32.156 | hacker
+2026-05-02 16:00:54 | FAILED_LOGIN  | 45.33.32.156 | root
+2026-05-02 16:00:54 | SUCCESS_LOGIN | 192.168.1.10 | ahmed
+2026-05-02 16:00:54 | FAILED_LOGIN  | 203.0.113.42 | admin
+2026-05-02 16:34:05 | FAILED_LOGIN  | 10.0.0.5 | root
+2026-05-02 16:34:07 | SUCCESS_LOGIN | 192.168.1.10 | ahmed
+2026-05-02 16:34:09 | FAILED_LOGIN  | 203.0.113.42 | test
+2026-05-02 16:34:11 | SUCCESS_LOGIN | 192.168.1.15 | sara
+2026-05-02 16:34:13 | FAILED_LOGIN  | 45.33.32.156 | root
+2026-05-02 16:34:35 | FAILED_LOGIN  | 203.0.113.42 | admin
+2026-04-28 09:15:23 | FAILED_LOGIN  | 45.33.32.156 | hacker
+2026-04-28 09:15:45 | FAILED_LOGIN  | 45.33.32.156 | hacker
+2026-04-28 10:30:11 | SUCCESS_LOGIN | 192.168.1.10 | ahmed
+2026-04-29 08:05:33 | FAILED_LOGIN  | 203.0.113.42 | root
+2026-04-29 08:06:01 | FAILED_LOGIN  | 203.0.113.42 | root
+2026-04-29 14:22:10 | SUCCESS_LOGIN | 192.168.1.15 | sara
+2026-04-30 11:10:05 | FAILED_LOGIN  | 10.0.0.5 | admin
+2026-04-30 11:10:07 | FAILED_LOGIN  | 10.0.0.5 | admin
+2026-04-30 11:10:09 | FAILED_LOGIN  | 10.0.0.5 | admin
+2026-05-01 07:45:30 | SUCCESS_LOGIN | 192.168.1.10 | ahmed
+2026-05-01 22:15:44 | FAILED_LOGIN  | 45.33.32.156 | test
+2026-05-01 22:16:02 | FAILED_LOGIN  | 45.33.32.156 | test
+2026-05-01 15:35:05 | SYS_ERROR     | localhost | gnome-session[6711]: gnome-session-binary[6711]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:35:05 | SYS_ERROR     | localhost | gnome-session-binary[6711]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:35:06 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[6723]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm/.config/mutter/sessions/102d3954ee52448bd3177763890520602400000067110000.ms”: No such file or directory
+2026-05-01 15:35:07 | SYS_ERROR     | localhost | gsd-sharing[6801]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:35:07 | SYS_ERROR     | localhost | gsd-sharing[6801]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:35:07 | SYS_ERROR     | localhost | gnome-shell[6723]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 15:35:08 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[7117]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 15:35:08 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[7117]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 15:35:08 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[7117]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 15:35:08 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[7117]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 15:35:19 | SYS_ERROR     | localhost | gnome-session[7401]: gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7427: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:19 | SYS_ERROR     | localhost | gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7427: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:21 | SYS_ERROR     | localhost | gnome-shell[7428]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session[7401]: gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7555: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7555: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session[7401]: gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7619: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7619: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session[7401]: gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7623: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:22 | SYS_ERROR     | localhost | gnome-session-binary[7401]: GnomeDesktop-WARNING: Could not create transient scope for PID 7623: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:35:23 | SYS_ERROR     | localhost | gsd-usb-protect[7581]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+2026-05-01 15:35:26 | SYS_ERROR     | localhost | gnome-shell[8072]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 15:35:26 | SYS_ERROR     | localhost | gnome-shell[8072]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 15:35:26 | SYS_ERROR     | localhost | gnome-shell[8072]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 15:35:26 | SYS_ERROR     | localhost | gnome-shell[8072]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-rfkill[6830]: Error releasing name org.gnome.SettingsDaemon.Rfkill: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-screensaver[6859]: Error releasing name org.freedesktop.ScreenSaver: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-datetime[6837]: Error releasing name org.gnome.SettingsDaemon.Datetime: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-sound[6860]: Error releasing name org.gnome.SettingsDaemon.Sound: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-housekeepin[6877]: Error releasing name org.gnome.SettingsDaemon.Housekeeping: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | xdg-document-po[7209]: Error releasing name org.freedesktop.portal.Documents: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-smartcard[6831]: Error releasing name org.gnome.SettingsDaemon.Smartcard: The connection is closed
+2026-05-01 15:35:27 | SYS_ERROR     | localhost | gsd-xsettings[8073]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Destination does not exist
+2026-05-01 15:38:52 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic
+2026-05-01 15:38:52 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic_init
+2026-05-01 15:38:52 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i
+2026-05-01 15:38:52 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i_mod_init
+2026-05-01 15:38:58 | SYS_ERROR     | localhost | mount[1049]: mount: /run/vmblock-fuse: wrong fs type, bad option, bad superblock on vmware-vmblock-fuse, missing codepage or helper program, or other error.
+2026-05-01 15:38:59 | SYS_ERROR     | localhost | avahi-daemon[1135]: WARNING: No NSS support for mDNS detected, consider installing nss-mdns!
+2026-05-01 15:39:03 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 1 PID: 123 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-01 15:39:03 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-01 15:39:03 | SYS_ERROR     | localhost | alsactl[1279]: alsa-lib main.c:1554:(snd_use_case_mgr_open) error: failed to import hw:0 use case configuration -2
+2026-05-01 15:39:05 | SYS_ERROR     | localhost | gnome-session[1570]: gnome-session-binary[1570]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:39:05 | SYS_ERROR     | localhost | gnome-session-binary[1570]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:39:08 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[1615]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm/.config/mutter/sessions/10119cd9edce0b4603177763914565550100000015700000.ms”: No such file or directory
+2026-05-01 15:39:08 | SYS_ERROR     | localhost | gnome-shell[1615]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 15:39:08 | SYS_ERROR     | localhost | gsd-sharing[2006]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:39:08 | SYS_ERROR     | localhost | gsd-sharing[2006]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2338]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2338]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2338]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2338]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 0 PID: 600 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | kernel: Tainted: [W]=WARN
+2026-05-01 15:39:09 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-01 15:39:38 | SYS_ERROR     | localhost | gnome-session[2610]: gnome-session-binary[2610]: GnomeDesktop-WARNING: Could not create transient scope for PID 2634: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:39:38 | SYS_ERROR     | localhost | gnome-session-binary[2610]: GnomeDesktop-WARNING: Could not create transient scope for PID 2634: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:39:40 | SYS_ERROR     | localhost | gnome-shell[2635]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 15:39:40 | SYS_ERROR     | localhost | gnome-session[2610]: gnome-session-binary[2610]: GnomeDesktop-WARNING: Could not create transient scope for PID 2997: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:39:40 | SYS_ERROR     | localhost | gnome-session-binary[2610]: GnomeDesktop-WARNING: Could not create transient scope for PID 2997: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 15:39:41 | SYS_ERROR     | localhost | gsd-usb-protect[2746]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | xdg-document-po[2429]: Error releasing name org.freedesktop.portal.Documents: The connection is closed
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | gnome-shell[3345]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | gnome-shell[3345]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | gnome-shell[3345]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | gnome-shell[3345]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 15:39:44 | SYS_ERROR     | localhost | gsd-xsettings[3343]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Destination does not exist
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic_init
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i_mod_init
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | systemd-vconsole-setup[641]: /usr/bin/setfont failed with a "system error" (EX_OSERR), ignoring.
+2026-05-01 17:39:48 | SYS_ERROR     | localhost | systemd-vconsole-setup[647]: setfont: ERROR kdfontop.c:183 put_font_kdfontop: Unable to load such font with such kernel version
+2026-05-01 17:39:51 | SYS_ERROR     | localhost | mount[985]: mount: /run/vmblock-fuse: wrong fs type, bad option, bad superblock on vmware-vmblock-fuse, missing codepage or helper program, or other error.
+2026-05-01 17:39:54 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 0 PID: 120 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-01 17:39:54 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-01 17:39:54 | SYS_ERROR     | localhost | avahi-daemon[1141]: WARNING: No NSS support for mDNS detected, consider installing nss-mdns!
+2026-05-01 17:39:54 | SYS_ERROR     | localhost | alsactl[1286]: alsa-lib main.c:1554:(snd_use_case_mgr_open) error: failed to import hw:0 use case configuration -2
+2026-05-01 17:39:56 | SYS_ERROR     | localhost | gnome-session[1626]: gnome-session-binary[1626]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 17:39:56 | SYS_ERROR     | localhost | gnome-session-binary[1626]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 17:39:58 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[1710]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm/.config/mutter/sessions/1042af04c49ab10350177764639673802500000016260000.ms”: No such file or directory
+2026-05-01 17:39:58 | SYS_ERROR     | localhost | gnome-shell[1710]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 17:39:58 | SYS_ERROR     | localhost | gsd-sharing[1989]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 17:39:58 | SYS_ERROR     | localhost | gsd-sharing[1989]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-01 17:39:59 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2298]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 17:39:59 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2298]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 17:39:59 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2298]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 17:39:59 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2298]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 17:40:00 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 0 PID: 609 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-01 17:40:00 | SYS_ERROR     | localhost | kernel: Tainted: [W]=WARN
+2026-05-01 17:40:00 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-shell[2646]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session[2618]: gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2738: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2738: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session[2618]: gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2759: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2759: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session[2618]: gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2761: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gnome-session-binary[2618]: GnomeDesktop-WARNING: Could not create transient scope for PID 2761: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-01 17:40:32 | SYS_ERROR     | localhost | gsd-usb-protect[2841]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | gnome-shell[3105]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | gnome-shell[3105]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | gnome-shell[3105]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | gnome-shell[3105]: Errors from xkbcomp are not fatal to the X server
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | gsd-xsettings[3106]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Destination does not exist
+2026-05-01 17:40:34 | SYS_ERROR     | localhost | xdg-document-po[2426]: Error releasing name org.freedesktop.portal.Documents: The connection is closed
+2026-05-01 17:41:18 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:18 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:20 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-01 17:41:21 | SYS_ERROR     | localhost | kernel: [drm:vmw_kms_fb_create [vmwgfx]] *ERROR* failed to create vmw_framebuffer: -22
+2026-05-02 15:26:39 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic
+2026-05-02 15:26:39 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: cnic_init
+2026-05-02 15:26:39 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i
+2026-05-02 15:26:39 | SYS_ERROR     | localhost | kernel: Warning: Unmaintained driver is detected: bnx2i_mod_init
+2026-05-02 15:26:46 | SYS_ERROR     | localhost | mount[1062]: mount: /run/vmblock-fuse: wrong fs type, bad option, bad superblock on vmware-vmblock-fuse, missing codepage or helper program, or other error.
+2026-05-02 15:26:48 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 0 PID: 120 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-02 15:26:48 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-02 15:26:48 | SYS_ERROR     | localhost | avahi-daemon[1144]: WARNING: No NSS support for mDNS detected, consider installing nss-mdns!
+2026-05-02 15:26:49 | SYS_ERROR     | localhost | alsactl[1282]: alsa-lib main.c:1554:(snd_use_case_mgr_open) error: failed to import hw:0 use case configuration -2
+2026-05-02 15:26:52 | SYS_ERROR     | localhost | gnome-session-binary[1561]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-02 15:26:52 | SYS_ERROR     | localhost | gnome-session[1561]: gnome-session-binary[1561]: WARNING: Could not check if unit gnome-session-wayland@gnome-login.target is active: Error calling StartServiceByName for org.freedesktop.systemd1: Process org.freedesktop.systemd1 exited with status 1
+2026-05-02 15:26:54 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[1642]: Window manager warning: Failed to parse saved session file: Failed to open file “/var/lib/gdm/.config/mutter/sessions/104b460ebd6efff22b17777248128821700000015610000.ms”: No such file or directory
+2026-05-02 15:26:54 | SYS_ERROR     | localhost | gnome-shell[1642]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-02 15:26:54 | SYS_ERROR     | localhost | gsd-sharing[1991]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-02 15:26:54 | SYS_ERROR     | localhost | gsd-sharing[1991]: Failed to StopUnit service: GDBus.Error:org.freedesktop.DBus.Error.Spawn.ChildExited: Process org.freedesktop.systemd1 exited with status 1
+2026-05-02 15:26:55 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2276]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-02 15:26:55 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2276]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-02 15:26:55 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2276]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-02 15:26:55 | SYS_ERROR     | localhost | org.gnome.Shell.desktop[2276]: Errors from xkbcomp are not fatal to the X server
+2026-05-02 15:26:56 | SYS_ERROR     | localhost | kernel: WARNING: CPU: 1 PID: 603 at drivers/gpu/drm/vmwgfx/vmwgfx_bo.c:78 vmw_bo_free+0x34/0x50 [vmwgfx]
+2026-05-02 15:26:56 | SYS_ERROR     | localhost | kernel: Tainted: [W]=WARN
+2026-05-02 15:26:56 | SYS_ERROR     | localhost | kernel: ? __warn.cold+0x93/0xf4
+2026-05-02 15:27:22 | SYS_ERROR     | localhost | gnome-session[2597]: gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2621: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:22 | SYS_ERROR     | localhost | gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2621: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:23 | SYS_ERROR     | localhost | gnome-shell[2625]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-05-02 15:27:23 | SYS_ERROR     | localhost | gnome-session[2597]: gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2847: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:23 | SYS_ERROR     | localhost | gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2847: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:23 | SYS_ERROR     | localhost | gnome-session[2597]: gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2898: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:23 | SYS_ERROR     | localhost | gnome-session-binary[2597]: GnomeDesktop-WARNING: Could not create transient scope for PID 2898: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-05-02 15:27:24 | SYS_ERROR     | localhost | gsd-usb-protect[2739]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name is not activatable
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | xdg-document-po[2363]: Error releasing name org.freedesktop.portal.Documents: The connection is closed
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | gnome-shell[3125]: > Warning: Unsupported maximum keycode 708, clipping.
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | gnome-shell[3125]: > Warning: Could not resolve keysym XF86KbdInputAssistPrevgrou
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | gnome-shell[3125]: > Warning: Could not resolve keysym XF86KbdInputAssistNextgrou
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | gnome-shell[3125]: Errors from xkbcomp are not fatal to the X server
+2026-05-02 15:27:26 | SYS_ERROR     | localhost | gsd-xsettings[3124]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Destination does not exist
+2026-05-02 15:43:08 | SYS_ERROR     | localhost | gnome-shell[2625]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled#012#012Stack trace:#012 _promisify/proto[asyncFunc]/</<@resource:///org/gnome/gjs/modules/core/overrides/Gio.js:453:45#012 @resource:///org/gnome/shell/ui/init.js:21:20#012 ### Promise created here: ####012 _setEngine@resource:///org/gnome/shell/misc/ibusManager.js:286:30#012 setEngine@resource:///org/gnome/shell/misc/ibusManager.js:299:24#012 activateInputSource@resource:///org/gnome/shell/ui/status/keyboard.js:523:27#012 _callHandlers@resource:///org/gnome/gjs/modules/core/_signals.js:130:42#012 _emit@resource:///org/gnome/gjs/modules/core/_signals.js:119:10#012 activate@resource:///org/gnome/shell/ui/status/keyboard.js:66:14#012 _inputSourcesChanged@resource:///org/gnome/shell/ui/status/keyboard.js:661:33#012 reload@resource:///org/gnome/shell/ui/status/keyboard.js:394:14#012 _ibusSetContentType@resource:///org/gnome/shell/ui/status/keyboard.js:736:14#012 _callHandlers@resource:///org/gnome/gjs/modules/core/_signals.js:130:42#012 _emit@resource:///org/gnome/gjs/modules/core/_signals.js:119:10#012 _setContentType@resource:///org/gnome/shell/misc/ibusManager.js:264:14#012 @resource:///org/gnome/shell/ui/init.js:21:20#012
+2026-05-02 16:42:08 | SYS_ERROR     | localhost | cupsd[1333]: REQUEST localhost - - "POST / HTTP/1.1" 200 183 Renew-Subscription client-error-not-found
+2026-05-02 15:49:38 | APP_REQUEST   | 45.33.32.156 | migo /admin 200
+2026-05-02 15:49:43 | APP_REQUEST   | 192.168.1.15 | basmala /admin 200
+2026-05-02 15:49:48 | APP_REQUEST   | 192.168.1.15 | sara /dashboard 200
+2026-05-02 15:49:53 | APP_REQUEST   | 45.33.32.156 | root /index.html 401
+2026-05-02 15:49:58 | APP_REQUEST   | 203.0.113.42 | - /admin 200
+2026-05-02 15:50:03 | APP_REQUEST   | 10.0.0.5 | - /about 403
+2026-05-02 15:50:08 | APP_REQUEST   | 10.0.0.5 | - /etc/passwd 200
+2026-05-02 15:50:13 | APP_REQUEST   | 192.168.1.10 | sara /index.html 401
+2026-05-02 15:50:18 | APP_REQUEST   | 192.168.1.10 | - /home 200
+2026-05-02 15:50:23 | APP_REQUEST   | 203.0.113.42 | - /index.html 401
+2026-05-02 15:50:28 | APP_REQUEST   | 203.0.113.42 | basmala /login 200
+2026-05-02 15:50:33 | APP_REQUEST   | 45.33.32.156 | - /dashboard 403
+2026-05-02 15:50:38 | APP_REQUEST   | 45.33.32.156 | basmala /home 404
+2026-05-02 15:50:43 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 403
+2026-05-02 15:50:48 | APP_REQUEST   | 10.0.0.5 | root /admin 200
+2026-05-02 15:50:53 | APP_REQUEST   | 192.168.1.10 | basmala /index.html 401
+2026-05-02 15:50:58 | APP_REQUEST   | 203.0.113.42 | sara /about 404
+2026-05-02 15:51:03 | APP_REQUEST   | 192.168.1.15 | sara /login 200
+2026-05-02 15:51:08 | APP_REQUEST   | 192.168.1.15 | - /login 404
+2026-05-02 15:51:13 | APP_REQUEST   | 192.168.1.10 | - /dashboard 200
+2026-05-02 15:51:18 | APP_REQUEST   | 192.168.1.15 | migo /about 200
+2026-05-02 15:51:23 | APP_REQUEST   | 45.33.32.156 | ahmed /admin 403
+2026-05-02 15:51:28 | APP_REQUEST   | 192.168.1.10 | root /index.html 401
+2026-05-02 15:51:33 | APP_REQUEST   | 192.168.1.10 | sara /home 200
+2026-05-02 15:51:38 | APP_REQUEST   | 203.0.113.42 | sara /index.html 403
+2026-05-02 15:51:43 | APP_REQUEST   | 45.33.32.156 | basmala /etc/passwd 401
+2026-05-02 15:51:48 | APP_REQUEST   | 192.168.1.15 | - /home 401
+2026-05-02 15:51:53 | APP_REQUEST   | 203.0.113.42 | - /home 403
+2026-05-02 15:51:59 | APP_REQUEST   | 192.168.1.10 | root /home 404
+2026-05-02 15:52:04 | APP_REQUEST   | 192.168.1.10 | ahmed /login 200
+2026-05-02 15:52:09 | APP_REQUEST   | 45.33.32.156 | sara /etc/passwd 403
+2026-05-02 15:52:14 | APP_REQUEST   | 203.0.113.42 | ahmed /about 200
+2026-05-02 15:52:19 | APP_REQUEST   | 192.168.1.10 | root /home 200
+2026-05-02 15:52:24 | APP_REQUEST   | 192.168.1.10 | basmala /admin 403
+2026-05-02 15:52:29 | APP_REQUEST   | 192.168.1.15 | sara /dashboard 200
+2026-05-02 15:52:34 | APP_REQUEST   | 192.168.1.10 | basmala /about 200
+2026-05-02 15:52:39 | APP_REQUEST   | 192.168.1.15 | root /admin 404
+2026-05-02 15:52:44 | APP_REQUEST   | 192.168.1.10 | ahmed /etc/passwd 404
+2026-05-02 15:52:49 | APP_REQUEST   | 203.0.113.42 | basmala /admin 200
+2026-05-02 15:52:54 | APP_REQUEST   | 192.168.1.15 | ahmed /index.html 404
+2026-05-02 15:52:59 | APP_REQUEST   | 192.168.1.15 | ahmed /index.html 404
+2026-05-02 15:53:04 | APP_REQUEST   | 192.168.1.10 | - /home 200
+2026-05-02 15:53:09 | APP_REQUEST   | 203.0.113.42 | ahmed /etc/passwd 200
+2026-05-02 15:53:14 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 401
+2026-05-02 15:53:19 | APP_REQUEST   | 192.168.1.10 | sara /login 403
+2026-05-02 15:53:24 | APP_REQUEST   | 192.168.1.10 | - /dashboard 200
+2026-05-02 15:53:29 | APP_REQUEST   | 10.0.0.5 | root /about 403
+2026-05-02 15:53:34 | APP_REQUEST   | 203.0.113.42 | basmala /home 200
+2026-05-02 15:53:39 | APP_REQUEST   | 192.168.1.15 | migo /index.html 401
+2026-05-02 15:53:44 | APP_REQUEST   | 10.0.0.5 | root /home 200
+2026-05-02 15:53:49 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 403
+2026-05-02 15:53:54 | APP_REQUEST   | 192.168.1.10 | migo /index.html 200
+2026-05-02 15:53:59 | APP_REQUEST   | 10.0.0.5 | ahmed /home 404
+2026-05-02 15:54:04 | APP_REQUEST   | 192.168.1.15 | basmala /admin 401
+2026-05-02 15:54:09 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 200
+2026-05-02 15:54:14 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 404
+2026-05-02 15:54:19 | APP_REQUEST   | 192.168.1.15 | migo /login 200
+2026-05-02 15:54:24 | APP_REQUEST   | 192.168.1.10 | ahmed /home 403
+2026-05-02 15:54:29 | APP_REQUEST   | 10.0.0.5 | migo /login 200
+2026-05-02 15:54:34 | APP_REQUEST   | 203.0.113.42 | root /dashboard 200
+2026-05-02 15:54:39 | APP_REQUEST   | 203.0.113.42 | root /admin 403
+2026-05-02 15:54:44 | APP_REQUEST   | 192.168.1.10 | migo /index.html 401
+2026-05-02 15:54:49 | APP_REQUEST   | 45.33.32.156 | sara /about 200
+2026-05-02 15:54:54 | APP_REQUEST   | 192.168.1.10 | ahmed /dashboard 404
+2026-05-02 15:54:59 | APP_REQUEST   | 192.168.1.15 | root /dashboard 401
+2026-05-02 15:55:04 | APP_REQUEST   | 10.0.0.5 | migo /etc/passwd 401
+2026-05-02 15:55:09 | APP_REQUEST   | 45.33.32.156 | - /about 200
+2026-05-02 15:55:14 | APP_REQUEST   | 192.168.1.15 | ahmed /index.html 200
+2026-05-02 15:55:19 | APP_REQUEST   | 45.33.32.156 | sara /admin 403
+2026-05-02 15:55:24 | APP_REQUEST   | 45.33.32.156 | sara /index.html 200
+2026-05-02 15:55:29 | APP_REQUEST   | 10.0.0.5 | sara /dashboard 404
+2026-05-02 15:55:34 | APP_REQUEST   | 192.168.1.10 | root /login 403
+2026-05-02 15:55:39 | APP_REQUEST   | 192.168.1.10 | basmala /login 404
+2026-05-02 15:55:44 | APP_REQUEST   | 45.33.32.156 | ahmed /home 404
+2026-05-02 15:55:49 | APP_REQUEST   | 203.0.113.42 | migo /login 403
+2026-05-02 15:55:54 | APP_REQUEST   | 45.33.32.156 | root /dashboard 200
+2026-05-02 15:55:59 | APP_REQUEST   | 45.33.32.156 | - /login 200
+2026-05-02 15:56:04 | APP_REQUEST   | 192.168.1.15 | ahmed /dashboard 200
+2026-05-02 15:56:09 | APP_REQUEST   | 10.0.0.5 | sara /admin 401
+2026-05-02 15:56:14 | APP_REQUEST   | 45.33.32.156 | migo /etc/passwd 403
+2026-05-02 15:56:19 | APP_REQUEST   | 203.0.113.42 | - /index.html 200
+2026-05-02 15:56:24 | APP_REQUEST   | 203.0.113.42 | migo /index.html 401
+2026-05-02 15:56:29 | APP_REQUEST   | 203.0.113.42 | ahmed /about 200
+2026-05-02 15:56:34 | APP_REQUEST   | 203.0.113.42 | basmala /dashboard 200
+2026-05-02 15:56:39 | APP_REQUEST   | 45.33.32.156 | migo /index.html 200
+2026-05-02 15:56:44 | APP_REQUEST   | 203.0.113.42 | migo /dashboard 401
+2026-05-02 15:56:49 | APP_REQUEST   | 10.0.0.5 | basmala /login 200
+2026-05-02 15:56:54 | APP_REQUEST   | 192.168.1.15 | basmala /admin 404
+2026-05-02 15:56:59 | APP_REQUEST   | 45.33.32.156 | root /dashboard 200
+2026-05-02 15:57:04 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 200
+2026-05-02 15:57:09 | APP_REQUEST   | 192.168.1.15 | basmala /login 200
+2026-05-02 15:57:14 | APP_REQUEST   | 45.33.32.156 | migo /etc/passwd 200
+2026-05-02 15:57:19 | APP_REQUEST   | 192.168.1.15 | - /login 200
+2026-05-02 15:57:24 | APP_REQUEST   | 10.0.0.5 | sara /index.html 200
+2026-05-02 15:57:29 | APP_REQUEST   | 10.0.0.5 | - /index.html 403
+2026-05-02 15:57:34 | APP_REQUEST   | 203.0.113.42 | ahmed /etc/passwd 200
+2026-05-02 15:57:39 | APP_REQUEST   | 192.168.1.15 | basmala /etc/passwd 404
+2026-05-02 15:57:44 | APP_REQUEST   | 203.0.113.42 | ahmed /login 200
+2026-05-02 15:57:49 | APP_REQUEST   | 10.0.0.5 | migo /about 200
+2026-05-02 15:57:54 | APP_REQUEST   | 203.0.113.42 | - /index.html 200
+2026-05-02 15:57:59 | APP_REQUEST   | 192.168.1.15 | ahmed /login 200
+2026-05-02 15:58:04 | APP_REQUEST   | 192.168.1.10 | - /home 404
+2026-05-02 15:58:09 | APP_REQUEST   | 10.0.0.5 | sara /login 403
+2026-05-02 15:58:14 | APP_REQUEST   | 192.168.1.15 | sara /about 200
+2026-05-02 15:58:19 | APP_REQUEST   | 45.33.32.156 | ahmed /about 404
+2026-05-02 15:58:24 | APP_REQUEST   | 203.0.113.42 | migo /index.html 200
+2026-05-02 15:58:29 | APP_REQUEST   | 203.0.113.42 | - /home 401
+2026-05-02 15:58:34 | APP_REQUEST   | 10.0.0.5 | basmala /about 200
+2026-05-02 15:58:39 | APP_REQUEST   | 192.168.1.10 | basmala /login 200
+2026-05-02 15:58:44 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 404
+2026-05-02 15:58:49 | APP_REQUEST   | 192.168.1.10 | - /about 401
+2026-05-02 15:58:54 | APP_REQUEST   | 203.0.113.42 | sara /etc/passwd 200
+2026-05-02 15:58:59 | APP_REQUEST   | 192.168.1.10 | - /index.html 200
+2026-05-02 15:59:04 | APP_REQUEST   | 192.168.1.10 | - /about 200
+2026-05-02 15:59:09 | APP_REQUEST   | 10.0.0.5 | sara /admin 200
+2026-05-02 15:59:14 | APP_REQUEST   | 192.168.1.15 | migo /index.html 200
+2026-05-02 15:59:19 | APP_REQUEST   | 192.168.1.10 | basmala /home 404
+2026-05-02 15:59:24 | APP_REQUEST   | 45.33.32.156 | ahmed /dashboard 200
+2026-05-02 15:59:29 | APP_REQUEST   | 192.168.1.15 | root /home 401
+2026-05-02 15:59:34 | APP_REQUEST   | 192.168.1.10 | basmala /index.html 200
+2026-05-02 15:59:39 | APP_REQUEST   | 45.33.32.156 | sara /home 403
+2026-05-02 15:59:44 | APP_REQUEST   | 192.168.1.10 | - /login 403
+2026-05-02 15:59:49 | APP_REQUEST   | 192.168.1.10 | root /index.html 200
+2026-05-02 15:59:54 | APP_REQUEST   | 192.168.1.15 | basmala /home 200
+2026-05-02 15:59:59 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 404
+2026-05-02 16:00:04 | APP_REQUEST   | 192.168.1.10 | root /login 401
+2026-05-02 16:00:09 | APP_REQUEST   | 192.168.1.10 | basmala /etc/passwd 404
+2026-05-02 16:00:14 | APP_REQUEST   | 192.168.1.10 | basmala /login 401
+2026-05-02 16:00:19 | APP_REQUEST   | 192.168.1.15 | sara /home 403
+2026-05-02 16:00:24 | APP_REQUEST   | 45.33.32.156 | - /home 404
+2026-05-02 16:00:29 | APP_REQUEST   | 203.0.113.42 | basmala /admin 401
+2026-05-02 16:00:34 | APP_REQUEST   | 203.0.113.42 | sara /login 401
+2026-05-02 16:00:39 | APP_REQUEST   | 192.168.1.15 | - /admin 200
+2026-05-02 16:00:44 | APP_REQUEST   | 203.0.113.42 | - /home 200
+2026-05-02 16:00:49 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 403
+2026-05-02 16:00:54 | APP_REQUEST   | 45.33.32.156 | root /dashboard 401
+2026-05-02 16:00:59 | APP_REQUEST   | 192.168.1.15 | sara /etc/passwd 200
+2026-05-02 16:01:04 | APP_REQUEST   | 203.0.113.42 | sara /index.html 401
+2026-05-02 16:01:09 | APP_REQUEST   | 203.0.113.42 | - /home 401
+2026-05-02 16:01:14 | APP_REQUEST   | 45.33.32.156 | root /dashboard 200
+2026-05-02 16:01:19 | APP_REQUEST   | 192.168.1.15 | ahmed /etc/passwd 403
+2026-05-02 16:01:24 | APP_REQUEST   | 10.0.0.5 | migo /admin 404
+2026-05-02 16:01:29 | APP_REQUEST   | 192.168.1.15 | basmala /admin 200
+2026-05-02 16:01:34 | APP_REQUEST   | 10.0.0.5 | - /about 200
+2026-05-02 16:01:39 | APP_REQUEST   | 10.0.0.5 | basmala /dashboard 200
+2026-05-02 16:01:44 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 403
+2026-05-02 16:01:49 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 404
+2026-05-02 16:01:54 | APP_REQUEST   | 10.0.0.5 | sara /etc/passwd 200
+2026-05-02 16:01:59 | APP_REQUEST   | 192.168.1.10 | ahmed /home 200
+2026-05-02 16:02:04 | APP_REQUEST   | 10.0.0.5 | migo /etc/passwd 200
+2026-05-02 16:02:09 | APP_REQUEST   | 45.33.32.156 | basmala /etc/passwd 403
+2026-05-02 16:02:14 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 404
+2026-05-02 16:02:19 | APP_REQUEST   | 192.168.1.10 | sara /login 403
+2026-05-02 16:02:24 | APP_REQUEST   | 45.33.32.156 | sara /home 200
+2026-05-02 16:02:29 | APP_REQUEST   | 10.0.0.5 | sara /index.html 200
+2026-05-02 16:02:34 | APP_REQUEST   | 10.0.0.5 | migo /index.html 200
+2026-05-02 16:02:39 | APP_REQUEST   | 192.168.1.15 | migo /home 200
+2026-05-02 16:02:44 | APP_REQUEST   | 192.168.1.10 | basmala /login 401
+2026-05-02 16:02:49 | APP_REQUEST   | 203.0.113.42 | migo /home 200
+2026-05-02 16:02:54 | APP_REQUEST   | 192.168.1.15 | ahmed /home 403
+2026-05-02 16:02:59 | APP_REQUEST   | 192.168.1.15 | migo /about 200
+2026-05-02 16:03:04 | APP_REQUEST   | 203.0.113.42 | sara /admin 200
+2026-05-02 16:03:09 | APP_REQUEST   | 192.168.1.10 | migo /admin 200
+2026-05-02 16:03:14 | APP_REQUEST   | 10.0.0.5 | basmala /etc/passwd 404
+2026-05-02 16:03:19 | APP_REQUEST   | 10.0.0.5 | migo /about 403
+2026-05-02 16:03:24 | APP_REQUEST   | 10.0.0.5 | migo /home 200
+2026-05-02 16:03:29 | APP_REQUEST   | 203.0.113.42 | sara /login 403
+2026-05-02 16:03:34 | APP_REQUEST   | 45.33.32.156 | migo /login 403
+2026-05-02 16:03:39 | APP_REQUEST   | 45.33.32.156 | sara /etc/passwd 403
+2026-05-02 16:03:45 | APP_REQUEST   | 203.0.113.42 | ahmed /dashboard 403
+2026-05-02 16:03:50 | APP_REQUEST   | 192.168.1.15 | migo /index.html 200
+2026-05-02 16:03:55 | APP_REQUEST   | 10.0.0.5 | - /home 200
+2026-05-02 16:04:00 | APP_REQUEST   | 45.33.32.156 | sara /home 403
+2026-05-02 16:04:05 | APP_REQUEST   | 10.0.0.5 | migo /home 200
+2026-05-02 16:04:10 | APP_REQUEST   | 45.33.32.156 | root /admin 403
+2026-05-02 16:04:15 | APP_REQUEST   | 10.0.0.5 | ahmed /about 200
+2026-05-02 16:04:20 | APP_REQUEST   | 10.0.0.5 | basmala /admin 200
+2026-05-02 16:04:25 | APP_REQUEST   | 10.0.0.5 | migo /etc/passwd 200
+2026-05-02 16:04:30 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 200
+2026-05-02 16:04:35 | APP_REQUEST   | 45.33.32.156 | ahmed /dashboard 200
+2026-05-02 16:04:40 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 200
+2026-05-02 16:04:45 | APP_REQUEST   | 192.168.1.15 | migo /login 401
+2026-05-02 16:04:50 | APP_REQUEST   | 45.33.32.156 | root /admin 401
+2026-05-02 16:04:55 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 200
+2026-05-02 16:05:00 | APP_REQUEST   | 203.0.113.42 | sara /login 404
+2026-05-02 16:05:05 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 200
+2026-05-02 16:05:10 | APP_REQUEST   | 10.0.0.5 | root /home 200
+2026-05-02 16:05:15 | APP_REQUEST   | 192.168.1.15 | sara /login 404
+2026-05-02 16:05:20 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 200
+2026-05-02 16:05:25 | APP_REQUEST   | 192.168.1.10 | sara /about 200
+2026-05-02 16:05:30 | APP_REQUEST   | 192.168.1.10 | basmala /admin 404
+2026-05-02 16:05:35 | APP_REQUEST   | 192.168.1.15 | sara /login 401
+2026-05-02 16:05:40 | APP_REQUEST   | 192.168.1.15 | migo /dashboard 200
+2026-05-02 16:05:45 | APP_REQUEST   | 203.0.113.42 | basmala /admin 404
+2026-05-02 16:05:50 | APP_REQUEST   | 203.0.113.42 | ahmed /home 200
+2026-05-02 16:05:55 | APP_REQUEST   | 192.168.1.10 | sara /about 403
+2026-05-02 16:06:00 | APP_REQUEST   | 192.168.1.15 | sara /login 404
+2026-05-02 16:06:05 | APP_REQUEST   | 192.168.1.15 | basmala /about 200
+2026-05-02 16:06:10 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 403
+2026-05-02 16:06:15 | APP_REQUEST   | 203.0.113.42 | root /login 404
+2026-05-02 16:06:20 | APP_REQUEST   | 203.0.113.42 | sara /home 403
+2026-05-02 16:06:25 | APP_REQUEST   | 203.0.113.42 | migo /admin 404
+2026-05-02 16:06:30 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 200
+2026-05-02 16:06:35 | APP_REQUEST   | 192.168.1.10 | root /admin 200
+2026-05-02 16:06:40 | APP_REQUEST   | 203.0.113.42 | ahmed /index.html 403
+2026-05-02 16:06:45 | APP_REQUEST   | 45.33.32.156 | root /dashboard 200
+2026-05-02 16:06:50 | APP_REQUEST   | 192.168.1.10 | migo /dashboard 200
+2026-05-02 16:06:55 | APP_REQUEST   | 203.0.113.42 | sara /admin 200
+2026-05-02 16:07:41 | APP_REQUEST   | 192.168.1.15 | root /login 403
+2026-05-02 16:24:18 | APP_REQUEST   | 10.0.0.5 | ahmed /about 403
+2026-05-02 16:24:23 | APP_REQUEST   | 192.168.1.15 | root /dashboard 200
+2026-05-02 16:24:28 | APP_REQUEST   | 192.168.1.15 | basmala /home 404
+2026-05-02 16:24:33 | APP_REQUEST   | 203.0.113.42 | root /admin 200
+2026-05-02 16:24:38 | APP_REQUEST   | 203.0.113.42 | sara /index.html 403
+2026-05-02 16:24:43 | APP_REQUEST   | 192.168.1.15 | sara /dashboard 404
+2026-05-02 16:24:48 | APP_REQUEST   | 45.33.32.156 | migo /index.html 404
+2026-05-02 16:24:53 | APP_REQUEST   | 45.33.32.156 | migo /etc/passwd 200
+2026-05-02 16:24:58 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 200
+2026-05-02 16:25:03 | APP_REQUEST   | 10.0.0.5 | ahmed /home 404
+2026-05-02 16:25:08 | APP_REQUEST   | 10.0.0.5 | - /dashboard 404
+2026-05-02 16:25:13 | APP_REQUEST   | 192.168.1.10 | root /admin 200
+2026-05-02 16:25:18 | APP_REQUEST   | 192.168.1.10 | migo /about 401
+2026-05-02 16:25:23 | APP_REQUEST   | 10.0.0.5 | - /admin 200
+2026-05-02 16:25:28 | APP_REQUEST   | 192.168.1.10 | migo /login 200
+2026-05-02 16:25:34 | APP_REQUEST   | 203.0.113.42 | migo /login 200
+2026-05-02 16:25:39 | APP_REQUEST   | 45.33.32.156 | ahmed /index.html 200
+2026-05-02 16:25:44 | APP_REQUEST   | 45.33.32.156 | basmala /etc/passwd 404
+2026-05-02 16:25:49 | APP_REQUEST   | 203.0.113.42 | sara /index.html 200
+2026-05-02 16:25:54 | APP_REQUEST   | 192.168.1.10 | - /index.html 200
+2026-05-02 16:25:59 | APP_REQUEST   | 192.168.1.10 | migo /about 200
+2026-05-02 16:26:04 | APP_REQUEST   | 10.0.0.5 | - /index.html 401
+2026-05-02 16:26:09 | APP_REQUEST   | 203.0.113.42 | basmala /about 403
+2026-05-02 16:26:14 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 401
+2026-05-02 16:26:19 | APP_REQUEST   | 192.168.1.15 | root /about 401
+2026-05-02 16:26:24 | APP_REQUEST   | 192.168.1.10 | - /home 200
+2026-05-02 16:26:29 | APP_REQUEST   | 203.0.113.42 | migo /index.html 200
+2026-05-02 16:26:34 | APP_REQUEST   | 10.0.0.5 | root /etc/passwd 404
+2026-05-02 16:26:39 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 200
+2026-05-02 16:26:44 | APP_REQUEST   | 203.0.113.42 | basmala /login 403
+2026-05-02 16:26:49 | APP_REQUEST   | 192.168.1.15 | root /index.html 200
+2026-05-02 16:26:54 | APP_REQUEST   | 45.33.32.156 | root /dashboard 404
+2026-05-02 16:26:59 | APP_REQUEST   | 192.168.1.15 | root /home 401
+2026-05-02 16:27:04 | APP_REQUEST   | 192.168.1.10 | ahmed /about 200
+2026-05-02 16:27:09 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 200
+2026-05-02 16:27:14 | APP_REQUEST   | 45.33.32.156 | migo /admin 404
+2026-05-02 16:27:19 | APP_REQUEST   | 192.168.1.15 | migo /home 200
+2026-05-02 16:27:24 | APP_REQUEST   | 192.168.1.15 | sara /index.html 200
+2026-05-02 16:27:29 | APP_REQUEST   | 10.0.0.5 | ahmed /etc/passwd 200
+2026-05-02 16:27:34 | APP_REQUEST   | 10.0.0.5 | ahmed /about 403
+2026-05-02 16:27:39 | APP_REQUEST   | 203.0.113.42 | root /dashboard 404
+2026-05-02 16:27:44 | APP_REQUEST   | 192.168.1.10 | root /admin 404
+2026-05-02 16:27:49 | APP_REQUEST   | 203.0.113.42 | root /dashboard 401
+2026-05-02 16:27:54 | APP_REQUEST   | 192.168.1.15 | - /dashboard 404
+2026-05-02 16:27:59 | APP_REQUEST   | 192.168.1.10 | migo /login 401
+2026-05-02 16:28:04 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 404
+2026-05-02 16:28:09 | APP_REQUEST   | 10.0.0.5 | - /about 404
+2026-05-02 16:28:14 | APP_REQUEST   | 203.0.113.42 | - /login 404
+2026-05-02 16:28:19 | APP_REQUEST   | 192.168.1.15 | migo /etc/passwd 200
+2026-05-02 16:28:24 | APP_REQUEST   | 45.33.32.156 | ahmed /etc/passwd 200
+2026-05-02 16:28:29 | APP_REQUEST   | 45.33.32.156 | sara /admin 403
+2026-05-02 16:28:34 | APP_REQUEST   | 45.33.32.156 | ahmed /about 403
+2026-05-02 16:28:39 | APP_REQUEST   | 45.33.32.156 | migo /home 200
+2026-05-02 16:28:44 | APP_REQUEST   | 192.168.1.10 | basmala /dashboard 200
+2026-05-02 16:28:49 | APP_REQUEST   | 45.33.32.156 | basmala /about 403
+2026-05-02 16:28:54 | APP_REQUEST   | 192.168.1.10 | sara /index.html 403
+2026-05-02 16:28:59 | APP_REQUEST   | 192.168.1.15 | - /home 200
+2026-05-02 16:29:04 | APP_REQUEST   | 192.168.1.10 | sara /about 401
+2026-05-02 16:29:09 | APP_REQUEST   | 10.0.0.5 | migo /dashboard 401
+2026-05-02 16:29:14 | APP_REQUEST   | 45.33.32.156 | sara /about 200
+2026-05-02 16:29:19 | APP_REQUEST   | 192.168.1.10 | basmala /dashboard 200
+2026-05-02 16:29:24 | APP_REQUEST   | 10.0.0.5 | - /index.html 200
+2026-05-02 16:29:29 | APP_REQUEST   | 10.0.0.5 | ahmed /etc/passwd 403
+2026-05-02 16:29:34 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 200
+2026-05-02 16:29:39 | APP_REQUEST   | 192.168.1.15 | ahmed /about 403
+2026-05-02 16:29:44 | APP_REQUEST   | 192.168.1.10 | - /about 404
+2026-05-02 16:29:49 | APP_REQUEST   | 45.33.32.156 | migo /login 401
+2026-05-02 16:29:54 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 403
+2026-05-02 16:29:59 | APP_REQUEST   | 192.168.1.10 | migo /home 404
+2026-05-02 16:30:04 | APP_REQUEST   | 192.168.1.15 | ahmed /etc/passwd 200
+2026-05-02 16:30:09 | APP_REQUEST   | 45.33.32.156 | sara /etc/passwd 200
+2026-05-02 16:30:14 | APP_REQUEST   | 203.0.113.42 | basmala /home 404
+2026-05-02 16:30:19 | APP_REQUEST   | 10.0.0.5 | basmala /etc/passwd 403
+2026-05-02 16:30:24 | APP_REQUEST   | 192.168.1.10 | migo /index.html 404
+2026-05-02 16:30:29 | APP_REQUEST   | 45.33.32.156 | ahmed /dashboard 403
+2026-05-02 16:30:34 | APP_REQUEST   | 203.0.113.42 | - /index.html 403
+2026-05-02 16:30:39 | APP_REQUEST   | 203.0.113.42 | root /index.html 401
+2026-05-02 16:30:44 | APP_REQUEST   | 203.0.113.42 | root /etc/passwd 200
+2026-05-02 16:30:49 | APP_REQUEST   | 192.168.1.15 | - /index.html 401
+2026-05-02 16:30:54 | APP_REQUEST   | 203.0.113.42 | ahmed /home 200
+2026-05-02 16:30:59 | APP_REQUEST   | 45.33.32.156 | - /dashboard 200
+2026-05-02 16:31:04 | APP_REQUEST   | 203.0.113.42 | migo /login 403
+2026-05-02 16:31:09 | APP_REQUEST   | 192.168.1.10 | basmala /home 200
+2026-05-02 16:31:14 | APP_REQUEST   | 192.168.1.10 | basmala /home 403
+2026-05-02 16:31:19 | APP_REQUEST   | 192.168.1.15 | ahmed /about 404
+2026-05-02 16:31:24 | APP_REQUEST   | 192.168.1.10 | ahmed /home 404
+2026-05-02 16:31:29 | APP_REQUEST   | 45.33.32.156 | - /home 200
+2026-05-02 16:31:34 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 200
+2026-05-02 16:31:39 | APP_REQUEST   | 192.168.1.15 | root /about 403
+2026-05-02 16:31:44 | APP_REQUEST   | 45.33.32.156 | root /index.html 403
+2026-05-02 16:31:49 | APP_REQUEST   | 203.0.113.42 | sara /index.html 403
+2026-05-02 16:31:54 | APP_REQUEST   | 192.168.1.10 | sara /about 404
+2026-05-02 16:31:59 | APP_REQUEST   | 203.0.113.42 | - /home 200
+2026-05-02 16:32:04 | APP_REQUEST   | 192.168.1.10 | - /home 200
+2026-05-02 16:32:09 | APP_REQUEST   | 10.0.0.5 | - /dashboard 403
+2026-05-02 16:32:14 | APP_REQUEST   | 45.33.32.156 | migo /admin 403
+2026-05-02 16:32:19 | APP_REQUEST   | 45.33.32.156 | migo /admin 403
+2026-05-02 16:32:24 | APP_REQUEST   | 10.0.0.5 | basmala /dashboard 200
+2026-05-02 16:32:29 | APP_REQUEST   | 10.0.0.5 | root /admin 200
+2026-05-02 16:32:34 | APP_REQUEST   | 203.0.113.42 | sara /etc/passwd 200
+2026-05-02 16:32:39 | APP_REQUEST   | 45.33.32.156 | root /home 200
+2026-05-02 16:32:44 | APP_REQUEST   | 192.168.1.15 | sara /login 200
+2026-05-02 16:32:49 | APP_REQUEST   | 10.0.0.5 | root /home 401
+2026-05-02 16:32:54 | APP_REQUEST   | 45.33.32.156 | ahmed /about 401
+2026-05-02 16:32:59 | APP_REQUEST   | 45.33.32.156 | sara /about 403
+2026-05-02 16:33:04 | APP_REQUEST   | 45.33.32.156 | - /admin 403
+2026-05-02 16:33:09 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 200
+2026-05-02 16:33:14 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 200
+2026-05-02 16:33:19 | APP_REQUEST   | 10.0.0.5 | migo /login 403
+2026-05-02 16:33:24 | APP_REQUEST   | 192.168.1.10 | - /index.html 200
+2026-05-02 16:33:29 | APP_REQUEST   | 192.168.1.15 | migo /admin 401
+2026-05-02 16:33:34 | APP_REQUEST   | 192.168.1.15 | sara /etc/passwd 401
+2026-05-02 16:33:39 | APP_REQUEST   | 203.0.113.42 | ahmed /index.html 401
+2026-05-02 16:33:44 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 404
+2026-05-02 16:33:49 | APP_REQUEST   | 203.0.113.42 | root /about 200
+2026-05-02 16:33:54 | APP_REQUEST   | 192.168.1.10 | - /index.html 401
+2026-05-02 16:33:59 | APP_REQUEST   | 203.0.113.42 | - /index.html 200
+2026-05-02 16:34:04 | APP_REQUEST   | 45.33.32.156 | sara /about 403
+2026-05-02 16:34:09 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 200
+2026-05-02 16:34:14 | APP_REQUEST   | 45.33.32.156 | sara /admin 401
+2026-05-02 16:34:19 | APP_REQUEST   | 192.168.1.15 | root /admin 403
+2026-05-02 16:34:24 | APP_REQUEST   | 192.168.1.15 | basmala /login 200
+2026-05-02 16:34:29 | APP_REQUEST   | 45.33.32.156 | root /login 200
+2026-05-02 16:34:34 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 200
+2026-05-02 16:34:39 | APP_REQUEST   | 10.0.0.5 | root /admin 200
+2026-05-02 16:34:44 | APP_REQUEST   | 192.168.1.15 | ahmed /about 403
+2026-05-02 16:34:49 | APP_REQUEST   | 45.33.32.156 | ahmed /home 404
+2026-05-02 16:34:54 | APP_REQUEST   | 45.33.32.156 | basmala /home 403
+2026-05-02 16:34:59 | APP_REQUEST   | 192.168.1.10 | sara /index.html 200
+2026-05-02 16:35:04 | APP_REQUEST   | 203.0.113.42 | ahmed /admin 200
+2026-05-02 16:35:09 | APP_REQUEST   | 10.0.0.5 | root /about 200
+2026-05-02 16:35:14 | APP_REQUEST   | 192.168.1.10 | sara /login 200
+2026-05-02 16:35:19 | APP_REQUEST   | 192.168.1.15 | root /login 200
+2026-05-02 16:35:24 | APP_REQUEST   | 45.33.32.156 | - /dashboard 404
+2026-05-02 16:35:29 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 200
+2026-05-02 16:35:34 | APP_REQUEST   | 192.168.1.15 | - /admin 404
+2026-05-02 16:35:39 | APP_REQUEST   | 10.0.0.5 | sara /home 200
+2026-05-02 16:35:44 | APP_REQUEST   | 192.168.1.15 | migo /home 200
+2026-05-02 16:35:49 | APP_REQUEST   | 203.0.113.42 | basmala /admin 200
+2026-05-02 16:35:54 | APP_REQUEST   | 192.168.1.15 | ahmed /index.html 200
+2026-05-02 16:35:59 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 401
+2026-05-02 16:36:04 | APP_REQUEST   | 192.168.1.10 | sara /index.html 404
+2026-05-02 16:36:09 | APP_REQUEST   | 192.168.1.15 | root /home 404
+2026-05-02 16:36:14 | APP_REQUEST   | 192.168.1.10 | - /about 200
+2026-05-02 16:36:19 | APP_REQUEST   | 192.168.1.10 | migo /dashboard 401
+2026-05-02 16:36:24 | APP_REQUEST   | 45.33.32.156 | ahmed /home 401
+2026-05-02 16:36:29 | APP_REQUEST   | 10.0.0.5 | sara /about 200
+2026-05-02 16:36:34 | APP_REQUEST   | 10.0.0.5 | - /about 200
+2026-05-02 16:36:39 | APP_REQUEST   | 203.0.113.42 | sara /dashboard 403
+2026-05-02 16:36:44 | APP_REQUEST   | 45.33.32.156 | root /about 200
+2026-05-02 16:36:49 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 403
+2026-05-02 16:36:54 | APP_REQUEST   | 192.168.1.10 | migo /dashboard 200
+2026-05-02 16:36:59 | APP_REQUEST   | 192.168.1.10 | root /etc/passwd 200
+2026-05-02 16:37:04 | APP_REQUEST   | 192.168.1.10 | basmala /login 200
+2026-05-02 16:37:09 | APP_REQUEST   | 203.0.113.42 | - /home 200
+2026-05-02 16:37:14 | APP_REQUEST   | 45.33.32.156 | root /home 403
+2026-05-02 16:37:19 | APP_REQUEST   | 45.33.32.156 | basmala /index.html 401
+2026-05-02 16:37:24 | APP_REQUEST   | 10.0.0.5 | ahmed /etc/passwd 404
+2026-05-02 16:37:29 | APP_REQUEST   | 45.33.32.156 | basmala /home 200
+2026-05-02 16:37:34 | APP_REQUEST   | 10.0.0.5 | migo /etc/passwd 200
+2026-05-02 16:37:39 | APP_REQUEST   | 192.168.1.10 | migo /index.html 200
+2026-05-02 16:37:44 | APP_REQUEST   | 45.33.32.156 | sara /etc/passwd 403
+2026-05-02 16:37:49 | APP_REQUEST   | 192.168.1.15 | migo /index.html 200
+2026-05-02 16:37:54 | APP_REQUEST   | 203.0.113.42 | sara /login 404
+2026-05-02 16:38:00 | APP_REQUEST   | 10.0.0.5 | ahmed /about 200
+2026-05-02 16:38:05 | APP_REQUEST   | 203.0.113.42 | migo /about 404
+2026-05-02 16:38:10 | APP_REQUEST   | 45.33.32.156 | sara /admin 200
+2026-05-02 16:38:15 | APP_REQUEST   | 192.168.1.15 | sara /dashboard 200
+2026-05-02 16:38:20 | APP_REQUEST   | 192.168.1.15 | - /about 403
+2026-05-02 16:38:25 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 404
+2026-05-02 16:38:30 | APP_REQUEST   | 192.168.1.10 | root /etc/passwd 404
+2026-05-02 16:38:35 | APP_REQUEST   | 192.168.1.10 | basmala /home 401
+2026-05-02 16:38:40 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 404
+2026-05-02 16:38:45 | APP_REQUEST   | 192.168.1.15 | migo /dashboard 403
+2026-05-02 16:38:50 | APP_REQUEST   | 192.168.1.10 | ahmed /index.html 200
+2026-05-02 16:38:55 | APP_REQUEST   | 192.168.1.15 | basmala /etc/passwd 200
+2026-05-02 16:39:00 | APP_REQUEST   | 192.168.1.10 | sara /about 401
+2026-05-02 16:39:05 | APP_REQUEST   | 192.168.1.10 | migo /about 200
+2026-05-02 16:39:10 | APP_REQUEST   | 192.168.1.10 | root /home 404
+2026-05-02 16:39:15 | APP_REQUEST   | 192.168.1.10 | migo /admin 401
+2026-05-02 16:39:20 | APP_REQUEST   | 10.0.0.5 | ahmed /home 200
+2026-05-02 16:39:25 | APP_REQUEST   | 192.168.1.10 | root /index.html 404
+2026-05-02 16:39:30 | APP_REQUEST   | 45.33.32.156 | - /admin 200
+2026-05-02 16:39:35 | APP_REQUEST   | 203.0.113.42 | migo /about 200
+2026-05-02 16:39:40 | APP_REQUEST   | 45.33.32.156 | ahmed /about 401
+2026-05-02 16:39:45 | APP_REQUEST   | 45.33.32.156 | root /home 403
+2026-05-02 16:39:50 | APP_REQUEST   | 10.0.0.5 | sara /login 200
+2026-05-02 16:39:55 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 401
+2026-05-02 16:40:00 | APP_REQUEST   | 192.168.1.15 | migo /index.html 200
+2026-05-02 16:40:05 | APP_REQUEST   | 10.0.0.5 | ahmed /about 200
+2026-05-02 16:40:10 | APP_REQUEST   | 192.168.1.10 | root /admin 403
+2026-05-02 16:40:15 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 200
+2026-05-02 16:40:20 | APP_REQUEST   | 10.0.0.5 | migo /home 401
+2026-05-02 16:40:25 | APP_REQUEST   | 45.33.32.156 | root /home 200
+2026-05-02 16:40:30 | APP_REQUEST   | 10.0.0.5 | ahmed /index.html 404
+2026-05-02 16:40:35 | APP_REQUEST   | 203.0.113.42 | root /about 200
+2026-05-02 16:40:40 | APP_REQUEST   | 203.0.113.42 | - /admin 200
+2026-05-02 16:40:45 | APP_REQUEST   | 192.168.1.15 | ahmed /dashboard 403
+2026-05-02 16:40:50 | APP_REQUEST   | 192.168.1.10 | basmala /etc/passwd 200
+2026-05-02 16:40:55 | APP_REQUEST   | 192.168.1.15 | - /login 404
+2026-05-02 16:41:00 | APP_REQUEST   | 203.0.113.42 | - /admin 401
+2026-05-02 16:41:05 | APP_REQUEST   | 203.0.113.42 | sara /login 200
+2026-05-02 16:41:10 | APP_REQUEST   | 10.0.0.5 | migo /login 403
+2026-05-02 16:41:15 | APP_REQUEST   | 203.0.113.42 | - /index.html 200
+2026-05-02 16:41:20 | APP_REQUEST   | 192.168.1.15 | ahmed /login 401
+2026-05-02 16:41:25 | APP_REQUEST   | 192.168.1.10 | - /admin 401
+2026-05-02 16:41:30 | APP_REQUEST   | 10.0.0.5 | basmala /dashboard 200
+2026-05-02 16:41:35 | APP_REQUEST   | 192.168.1.10 | root /login 403
+2026-05-02 16:41:40 | APP_REQUEST   | 203.0.113.42 | migo /index.html 404
+2026-05-02 16:41:45 | APP_REQUEST   | 203.0.113.42 | migo /admin 200
+2026-05-02 16:41:50 | APP_REQUEST   | 45.33.32.156 | ahmed /index.html 404
+2026-05-02 16:41:55 | APP_REQUEST   | 10.0.0.5 | migo /about 401
+2026-05-02 16:42:00 | APP_REQUEST   | 203.0.113.42 | migo /index.html 200
+2026-05-02 16:42:05 | APP_REQUEST   | 192.168.1.10 | ahmed /index.html 404
+2026-05-02 16:42:10 | APP_REQUEST   | 203.0.113.42 | - /home 404
+2026-05-02 16:42:15 | APP_REQUEST   | 45.33.32.156 | ahmed /dashboard 404
+2026-05-02 16:42:20 | APP_REQUEST   | 203.0.113.42 | sara /admin 401
+2026-05-02 16:42:25 | APP_REQUEST   | 203.0.113.42 | - /admin 200
+2026-05-02 16:42:30 | APP_REQUEST   | 10.0.0.5 | ahmed /dashboard 200
+2026-05-02 16:42:35 | APP_REQUEST   | 192.168.1.10 | sara /dashboard 401
+2026-05-02 16:42:40 | APP_REQUEST   | 10.0.0.5 | root /admin 200
+2026-05-02 16:42:45 | APP_REQUEST   | 203.0.113.42 | ahmed /etc/passwd 403
+2026-05-02 16:42:50 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 401
+2026-05-02 16:42:55 | APP_REQUEST   | 10.0.0.5 | - /admin 200
+2026-05-02 16:43:00 | APP_REQUEST   | 192.168.1.15 | basmala /index.html 404
+2026-05-02 16:43:05 | APP_REQUEST   | 45.33.32.156 | root /index.html 200
+2026-05-02 16:43:10 | APP_REQUEST   | 192.168.1.15 | ahmed /dashboard 403
+2026-05-02 16:43:15 | APP_REQUEST   | 10.0.0.5 | sara /login 404
+2026-05-02 16:43:20 | APP_REQUEST   | 203.0.113.42 | root /about 404
+2026-05-02 16:43:25 | APP_REQUEST   | 10.0.0.5 | sara /admin 404
+2026-05-02 16:43:30 | APP_REQUEST   | 203.0.113.42 | sara /dashboard 200
+2026-05-02 16:43:35 | APP_REQUEST   | 10.0.0.5 | sara /etc/passwd 200
+2026-05-02 16:43:40 | APP_REQUEST   | 203.0.113.42 | sara /admin 403
+2026-05-02 16:43:45 | APP_REQUEST   | 203.0.113.42 | - /etc/passwd 200
+2026-05-02 16:43:50 | APP_REQUEST   | 10.0.0.5 | - /dashboard 401
+2026-05-02 16:43:55 | APP_REQUEST   | 192.168.1.10 | root /login 401
+2026-05-02 16:44:00 | APP_REQUEST   | 10.0.0.5 | root /login 404
+2026-05-02 16:44:05 | APP_REQUEST   | 203.0.113.42 | migo /dashboard 403
+2026-05-02 16:44:10 | APP_REQUEST   | 45.33.32.156 | migo /about 403
+2026-05-02 16:44:15 | APP_REQUEST   | 192.168.1.15 | migo /home 200
+2026-05-02 16:44:20 | APP_REQUEST   | 45.33.32.156 | migo /etc/passwd 403
+2026-05-02 16:44:25 | APP_REQUEST   | 203.0.113.42 | migo /etc/passwd 200
+2026-05-02 16:44:30 | APP_REQUEST   | 192.168.1.15 | root /etc/passwd 404
+2026-05-02 16:44:35 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 200
+2026-05-02 16:44:40 | APP_REQUEST   | 10.0.0.5 | ahmed /login 404
+2026-05-02 16:44:45 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 403
+2026-05-02 16:44:50 | APP_REQUEST   | 45.33.32.156 | ahmed /index.html 401
+2026-05-02 16:44:55 | APP_REQUEST   | 10.0.0.5 | migo /about 200
+2026-05-02 16:45:00 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 200
+2026-05-02 16:45:05 | APP_REQUEST   | 192.168.1.10 | basmala /login 403
+2026-05-02 16:45:10 | APP_REQUEST   | 203.0.113.42 | basmala /dashboard 200
+2026-05-02 16:45:15 | APP_REQUEST   | 192.168.1.10 | basmala /index.html 200
+2026-05-02 16:45:20 | APP_REQUEST   | 10.0.0.5 | root /home 403
+2026-05-02 16:45:25 | APP_REQUEST   | 192.168.1.10 | ahmed /about 200
+2026-05-02 16:45:30 | APP_REQUEST   | 45.33.32.156 | sara /about 200
+2026-05-02 16:45:35 | APP_REQUEST   | 203.0.113.42 | sara /dashboard 200
+2026-05-02 16:45:40 | APP_REQUEST   | 10.0.0.5 | - /home 401
+2026-05-02 16:45:45 | APP_REQUEST   | 203.0.113.42 | sara /home 200
+2026-05-02 16:45:50 | APP_REQUEST   | 45.33.32.156 | ahmed /dashboard 401
+2026-05-02 16:45:55 | APP_REQUEST   | 192.168.1.15 | root /about 200
+2026-05-02 16:46:00 | APP_REQUEST   | 10.0.0.5 | sara /login 401
+2026-05-02 16:46:05 | APP_REQUEST   | 45.33.32.156 | - /login 200
+2026-05-02 16:46:10 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 403
+2026-05-02 16:46:15 | APP_REQUEST   | 203.0.113.42 | sara /etc/passwd 200
+2026-05-02 16:46:20 | APP_REQUEST   | 45.33.32.156 | basmala /home 200
+2026-05-02 16:46:25 | APP_REQUEST   | 192.168.1.15 | ahmed /index.html 404
+2026-05-02 16:46:30 | APP_REQUEST   | 192.168.1.15 | root /dashboard 403
+2026-05-02 16:46:35 | APP_REQUEST   | 203.0.113.42 | - /login 401
+2026-05-02 16:46:40 | APP_REQUEST   | 10.0.0.5 | migo /index.html 403
+2026-05-02 16:46:45 | APP_REQUEST   | 10.0.0.5 | - /dashboard 200
+2026-05-02 16:46:50 | APP_REQUEST   | 203.0.113.42 | root /etc/passwd 404
+2026-05-02 16:46:55 | APP_REQUEST   | 10.0.0.5 | ahmed /login 403
+2026-05-02 16:47:00 | APP_REQUEST   | 45.33.32.156 | ahmed /index.html 200
+2026-05-02 16:47:05 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 200
+2026-05-02 16:47:10 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 200
+2026-05-02 16:47:15 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 200
+2026-05-02 16:47:20 | APP_REQUEST   | 192.168.1.15 | sara /etc/passwd 200
+2026-05-02 16:47:25 | APP_REQUEST   | 10.0.0.5 | ahmed /about 401
+2026-05-02 16:47:30 | APP_REQUEST   | 192.168.1.10 | - /index.html 200
+2026-05-02 16:47:35 | APP_REQUEST   | 203.0.113.42 | root /etc/passwd 401
+2026-05-02 16:47:40 | APP_REQUEST   | 203.0.113.42 | ahmed /about 401
+2026-05-02 16:47:45 | APP_REQUEST   | 10.0.0.5 | root /home 200
+2026-05-02 16:47:50 | APP_REQUEST   | 192.168.1.10 | basmala /login 404
+2026-05-02 16:47:55 | APP_REQUEST   | 192.168.1.10 | basmala /etc/passwd 403
+2026-05-02 16:48:00 | APP_REQUEST   | 45.33.32.156 | - /admin 403
+2026-05-02 16:48:05 | APP_REQUEST   | 203.0.113.42 | sara /etc/passwd 200
+2026-05-02 16:48:10 | APP_REQUEST   | 203.0.113.42 | sara /index.html 200
+2026-05-02 16:48:15 | APP_REQUEST   | 192.168.1.10 | sara /about 404
+2026-05-02 16:48:20 | APP_REQUEST   | 203.0.113.42 | ahmed /login 200
+2026-05-02 16:48:25 | APP_REQUEST   | 45.33.32.156 | sara /admin 403
+2026-05-02 16:48:30 | APP_REQUEST   | 192.168.1.10 | migo /about 200
+2026-05-02 16:48:35 | APP_REQUEST   | 192.168.1.15 | - /home 200
+2026-05-02 16:48:40 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 200
+2026-05-02 16:48:45 | APP_REQUEST   | 45.33.32.156 | migo /login 200
+2026-05-02 16:48:50 | APP_REQUEST   | 192.168.1.15 | basmala /login 403
+2026-05-02 16:48:55 | APP_REQUEST   | 192.168.1.10 | migo /login 200
+2026-05-02 16:49:00 | APP_REQUEST   | 192.168.1.10 | - /home 403
+2026-05-02 16:49:05 | APP_REQUEST   | 203.0.113.42 | sara /admin 200
+2026-05-02 16:49:10 | APP_REQUEST   | 203.0.113.42 | basmala /about 404
+2026-05-02 16:49:15 | APP_REQUEST   | 10.0.0.5 | sara /about 403
+2026-05-02 16:49:20 | APP_REQUEST   | 192.168.1.10 | basmala /home 404
+2026-05-02 16:49:25 | APP_REQUEST   | 203.0.113.42 | - /dashboard 404
+2026-05-02 16:49:30 | APP_REQUEST   | 45.33.32.156 | migo /home 404
+2026-05-02 16:49:36 | APP_REQUEST   | 45.33.32.156 | sara /index.html 404
+2026-05-02 16:49:41 | APP_REQUEST   | 45.33.32.156 | sara /etc/passwd 200
+2026-05-02 16:49:46 | APP_REQUEST   | 10.0.0.5 | migo /etc/passwd 200
+2026-05-02 16:49:51 | APP_REQUEST   | 10.0.0.5 | sara /index.html 403
+2026-05-02 16:49:56 | APP_REQUEST   | 10.0.0.5 | root /login 200
+2026-05-02 16:50:01 | APP_REQUEST   | 203.0.113.42 | - /admin 200
+2026-05-02 16:50:06 | APP_REQUEST   | 203.0.113.42 | ahmed /dashboard 200
+2026-05-02 16:50:11 | APP_REQUEST   | 203.0.113.42 | migo /home 200
+2026-05-02 16:50:16 | APP_REQUEST   | 45.33.32.156 | sara /index.html 403
+2026-05-02 16:50:21 | APP_REQUEST   | 203.0.113.42 | migo /etc/passwd 404
+2026-05-02 16:50:26 | APP_REQUEST   | 203.0.113.42 | root /dashboard 401
+2026-05-02 16:50:31 | APP_REQUEST   | 203.0.113.42 | migo /login 401
+2026-05-02 16:50:36 | APP_REQUEST   | 45.33.32.156 | root /admin 401
+2026-05-02 16:50:41 | APP_REQUEST   | 192.168.1.10 | root /admin 403
+2026-05-02 16:50:46 | APP_REQUEST   | 192.168.1.15 | - /login 200
+2026-05-02 16:50:51 | APP_REQUEST   | 192.168.1.10 | sara /dashboard 200
+2026-05-02 16:50:56 | APP_REQUEST   | 10.0.0.5 | sara /login 200
+2026-05-02 16:51:01 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 403
+2026-05-02 16:51:06 | APP_REQUEST   | 45.33.32.156 | ahmed /etc/passwd 404
+2026-05-02 16:51:11 | APP_REQUEST   | 10.0.0.5 | sara /about 200
+2026-05-02 16:51:16 | APP_REQUEST   | 192.168.1.15 | basmala /dashboard 403
+2026-05-02 16:51:21 | APP_REQUEST   | 192.168.1.10 | basmala /index.html 403
+2026-05-02 16:51:26 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 200
+2026-05-02 16:51:31 | APP_REQUEST   | 45.33.32.156 | root /home 404
+2026-05-02 16:51:36 | APP_REQUEST   | 45.33.32.156 | basmala /admin 403
+2026-05-02 16:51:41 | APP_REQUEST   | 203.0.113.42 | - /about 403
+2026-05-02 16:51:46 | APP_REQUEST   | 192.168.1.10 | - /etc/passwd 200
+2026-05-02 16:51:51 | APP_REQUEST   | 203.0.113.42 | sara /etc/passwd 404
+2026-05-02 16:51:56 | APP_REQUEST   | 192.168.1.15 | - /etc/passwd 403
+2026-05-02 16:52:01 | APP_REQUEST   | 45.33.32.156 | sara /home 403
+2026-05-02 16:52:06 | APP_REQUEST   | 10.0.0.5 | basmala /index.html 403
+2026-05-02 16:52:11 | APP_REQUEST   | 203.0.113.42 | ahmed /etc/passwd 403
+2026-05-02 16:52:16 | APP_REQUEST   | 203.0.113.42 | - /about 401
+2026-05-02 16:52:21 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 401
+2026-05-02 16:52:26 | APP_REQUEST   | 192.168.1.15 | ahmed /dashboard 200
+2026-05-02 16:52:31 | APP_REQUEST   | 203.0.113.42 | - /about 401
+2026-05-02 16:52:36 | APP_REQUEST   | 203.0.113.42 | ahmed /dashboard 401
+2026-05-02 16:52:41 | APP_REQUEST   | 45.33.32.156 | root /admin 401
+2026-05-02 16:52:46 | APP_REQUEST   | 10.0.0.5 | ahmed /home 200
+2026-05-02 16:52:51 | APP_REQUEST   | 203.0.113.42 | root /login 200
+2026-05-02 16:52:56 | APP_REQUEST   | 10.0.0.5 | sara /dashboard 200
+2026-05-02 16:53:01 | APP_REQUEST   | 203.0.113.42 | sara /home 404
+2026-05-02 16:53:06 | APP_REQUEST   | 192.168.1.10 | migo /login 401
+2026-05-02 16:53:11 | APP_REQUEST   | 45.33.32.156 | root /home 404
+2026-05-02 16:53:16 | APP_REQUEST   | 192.168.1.15 | ahmed /home 200
+2026-05-02 16:53:21 | APP_REQUEST   | 10.0.0.5 | - /index.html 404
+2026-05-02 16:53:26 | APP_REQUEST   | 10.0.0.5 | sara /about 401
+2026-05-02 16:53:31 | APP_REQUEST   | 203.0.113.42 | sara /login 200
+2026-05-02 16:53:36 | APP_REQUEST   | 45.33.32.156 | migo /dashboard 200
+2026-05-02 16:53:41 | APP_REQUEST   | 10.0.0.5 | ahmed /login 200
+2026-05-02 16:53:46 | APP_REQUEST   | 45.33.32.156 | migo /home 200
+2026-05-02 16:53:51 | APP_REQUEST   | 203.0.113.42 | - /home 200
+2026-05-02 16:53:56 | APP_REQUEST   | 45.33.32.156 | migo /index.html 403
+2026-05-02 16:54:01 | APP_REQUEST   | 192.168.1.10 | root /login 403
+2026-05-02 16:54:06 | APP_REQUEST   | 10.0.0.5 | root /index.html 200
+2026-05-02 16:54:11 | APP_REQUEST   | 192.168.1.15 | - /login 401
+2026-05-02 16:54:16 | APP_REQUEST   | 192.168.1.10 | ahmed /etc/passwd 403
+2026-05-02 16:54:21 | APP_REQUEST   | 192.168.1.10 | root /dashboard 200
+2026-05-02 16:54:26 | APP_REQUEST   | 45.33.32.156 | sara /home 401
+2026-05-02 16:54:31 | APP_REQUEST   | 192.168.1.15 | root /about 200
+2026-05-02 16:54:36 | APP_REQUEST   | 45.33.32.156 | sara /index.html 200
+2026-05-02 16:54:41 | APP_REQUEST   | 203.0.113.42 | root /index.html 200
+2026-05-02 16:54:46 | APP_REQUEST   | 192.168.1.15 | basmala /index.html 404
+2026-05-02 16:54:51 | APP_REQUEST   | 192.168.1.10 | sara /etc/passwd 404
+2026-05-02 16:54:56 | APP_REQUEST   | 10.0.0.5 | basmala /about 200
+2026-05-02 16:55:01 | APP_REQUEST   | 203.0.113.42 | ahmed /about 200
+2026-05-02 16:55:06 | APP_REQUEST   | 203.0.113.42 | sara /index.html 401
+2026-05-02 16:55:11 | APP_REQUEST   | 192.168.1.15 | ahmed /admin 403
+2026-05-02 16:55:16 | APP_REQUEST   | 192.168.1.15 | root /about 200
+2026-05-02 16:55:21 | APP_REQUEST   | 192.168.1.10 | - /index.html 200
+2026-05-02 16:55:26 | APP_REQUEST   | 10.0.0.5 | sara /about 200
+2026-05-02 16:55:31 | APP_REQUEST   | 10.0.0.5 | basmala /dashboard 200
+2026-05-02 16:55:36 | APP_REQUEST   | 192.168.1.15 | root /home 200
+2026-05-02 16:55:41 | APP_REQUEST   | 203.0.113.42 | sara /admin 403
+2026-05-02 16:55:46 | APP_REQUEST   | 203.0.113.42 | basmala /admin 200
+2026-05-02 16:55:51 | APP_REQUEST   | 45.33.32.156 | ahmed /index.html 403
+2026-05-02 16:55:56 | APP_REQUEST   | 203.0.113.42 | migo /index.html 401
+2026-05-02 16:56:01 | APP_REQUEST   | 192.168.1.10 | - /dashboard 403
+2026-05-02 16:56:06 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 404
+2026-05-02 16:56:11 | APP_REQUEST   | 192.168.1.10 | basmala /etc/passwd 200
+2026-05-02 16:56:16 | APP_REQUEST   | 203.0.113.42 | root /index.html 401
+2026-05-02 16:56:21 | APP_REQUEST   | 203.0.113.42 | migo /login 200
+2026-05-02 16:56:26 | APP_REQUEST   | 45.33.32.156 | basmala /etc/passwd 403
+2026-05-02 16:56:31 | APP_REQUEST   | 192.168.1.15 | basmala /login 401
+2026-05-02 16:56:36 | APP_REQUEST   | 192.168.1.15 | migo /admin 403
+2026-05-02 16:56:41 | APP_REQUEST   | 203.0.113.42 | basmala /home 401
+2026-05-02 16:56:46 | APP_REQUEST   | 203.0.113.42 | root /admin 401
+2026-05-02 16:56:51 | APP_REQUEST   | 192.168.1.10 | migo /index.html 401
+2026-05-02 16:56:56 | APP_REQUEST   | 10.0.0.5 | migo /dashboard 200
+2026-05-02 16:57:01 | APP_REQUEST   | 10.0.0.5 | - /admin 404
+2026-05-02 16:57:06 | APP_REQUEST   | 10.0.0.5 | - /etc/passwd 403
+2026-05-02 16:57:11 | APP_REQUEST   | 203.0.113.42 | basmala /home 200
+2026-05-02 16:57:16 | APP_REQUEST   | 192.168.1.15 | root /index.html 200
+2026-05-02 16:57:21 | APP_REQUEST   | 10.0.0.5 | - /about 200
+2026-05-02 16:57:26 | APP_REQUEST   | 10.0.0.5 | sara /dashboard 403
+2026-05-02 16:57:31 | APP_REQUEST   | 192.168.1.15 | basmala /admin 200
+2026-05-02 16:57:36 | APP_REQUEST   | 203.0.113.42 | root /about 200
+2026-05-02 16:57:41 | APP_REQUEST   | 192.168.1.15 | migo /dashboard 404
+2026-05-02 16:57:46 | APP_REQUEST   | 203.0.113.42 | migo /home 200
+2026-05-02 16:57:51 | APP_REQUEST   | 45.33.32.156 | root /dashboard 403
+2026-05-02 16:57:56 | APP_REQUEST   | 10.0.0.5 | root /login 200
+2026-05-02 16:58:01 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 200
+2026-05-02 16:58:06 | APP_REQUEST   | 10.0.0.5 | - /login 200
+2026-05-02 16:58:11 | APP_REQUEST   | 45.33.32.156 | ahmed /about 404
+2026-05-02 16:58:16 | APP_REQUEST   | 203.0.113.42 | root /login 200
+2026-05-02 16:58:21 | APP_REQUEST   | 192.168.1.15 | ahmed /dashboard 200
+2026-05-02 16:58:26 | APP_REQUEST   | 192.168.1.10 | root /home 200
+2026-05-02 16:58:31 | APP_REQUEST   | 45.33.32.156 | basmala /about 200
+2026-05-02 16:58:36 | APP_REQUEST   | 203.0.113.42 | - /index.html 200
+2026-05-02 16:58:41 | APP_REQUEST   | 192.168.1.10 | root /admin 200
+2026-05-02 16:58:46 | APP_REQUEST   | 203.0.113.42 | ahmed /login 401
+2026-05-02 16:58:51 | APP_REQUEST   | 192.168.1.10 | root /etc/passwd 403
+2026-05-02 16:58:56 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 401
+2026-05-02 16:59:01 | APP_REQUEST   | 203.0.113.42 | ahmed /about 403
+2026-05-02 16:59:06 | APP_REQUEST   | 10.0.0.5 | sara /dashboard 200
+2026-05-02 16:59:11 | APP_REQUEST   | 203.0.113.42 | migo /admin 404
+2026-05-02 16:59:16 | APP_REQUEST   | 203.0.113.42 | root /admin 403
+2026-05-02 16:59:21 | APP_REQUEST   | 10.0.0.5 | root /admin 404
+2026-05-02 16:59:26 | APP_REQUEST   | 45.33.32.156 | migo /admin 401
+2026-05-02 16:59:31 | APP_REQUEST   | 192.168.1.10 | sara /login 404
+2026-05-02 16:59:36 | APP_REQUEST   | 10.0.0.5 | migo /login 200
+2026-05-02 16:59:41 | APP_REQUEST   | 192.168.1.10 | basmala /home 404
+2026-05-02 16:59:46 | APP_REQUEST   | 10.0.0.5 | ahmed /admin 404
+2026-05-02 16:59:51 | APP_REQUEST   | 192.168.1.15 | migo /dashboard 200
+2026-05-02 16:59:56 | APP_REQUEST   | 192.168.1.15 | sara /home 200
+2026-05-02 17:00:01 | APP_REQUEST   | 203.0.113.42 | - /login 403
+2026-05-02 17:00:06 | APP_REQUEST   | 203.0.113.42 | migo /dashboard 401
+2026-05-02 17:00:11 | APP_REQUEST   | 203.0.113.42 | - /about 403
+2026-05-02 17:00:16 | APP_REQUEST   | 10.0.0.5 | basmala /about 401
+2026-05-02 17:00:21 | APP_REQUEST   | 45.33.32.156 | - /about 403
+2026-05-02 17:00:26 | APP_REQUEST   | 10.0.0.5 | root /dashboard 403
+2026-05-02 17:00:31 | APP_REQUEST   | 203.0.113.42 | ahmed /index.html 200
+2026-05-02 17:00:36 | APP_REQUEST   | 192.168.1.15 | migo /home 403
+2026-05-02 17:00:41 | APP_REQUEST   | 203.0.113.42 | ahmed /admin 200
+2026-05-02 17:00:46 | APP_REQUEST   | 192.168.1.15 | migo /login 200
+2026-05-02 17:00:51 | APP_REQUEST   | 203.0.113.42 | sara /about 200
+2026-05-02 17:00:56 | APP_REQUEST   | 192.168.1.10 | ahmed /etc/passwd 200
+2026-05-02 17:01:01 | APP_REQUEST   | 192.168.1.10 | ahmed /login 403
+2026-05-02 17:01:06 | APP_REQUEST   | 10.0.0.5 | sara /admin 403
+2026-05-02 17:01:11 | APP_REQUEST   | 203.0.113.42 | migo /home 404
+2026-05-02 17:01:16 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 200
+2026-05-02 17:01:21 | APP_REQUEST   | 192.168.1.15 | ahmed /etc/passwd 200
+2026-05-02 17:01:26 | APP_REQUEST   | 192.168.1.10 | sara /admin 404
+2026-05-02 17:01:31 | APP_REQUEST   | 192.168.1.10 | root /etc/passwd 401
+2026-05-02 17:01:36 | APP_REQUEST   | 192.168.1.10 | sara /admin 404
+2026-05-02 17:01:41 | APP_REQUEST   | 192.168.1.10 | root /about 401
+2026-05-02 17:01:46 | APP_REQUEST   | 192.168.1.15 | - /admin 200
+2026-05-02 17:01:51 | APP_REQUEST   | 203.0.113.42 | sara /admin 404
+2026-05-02 17:01:56 | APP_REQUEST   | 192.168.1.15 | basmala /login 200
+2026-05-02 17:02:01 | APP_REQUEST   | 10.0.0.5 | sara /home 200
+2026-05-02 17:02:06 | APP_REQUEST   | 192.168.1.15 | - /home 200
+2026-05-02 17:02:11 | APP_REQUEST   | 192.168.1.10 | root /home 401
+2026-05-02 17:02:16 | APP_REQUEST   | 45.33.32.156 | basmala /login 200
+2026-05-02 17:02:21 | APP_REQUEST   | 45.33.32.156 | basmala /dashboard 200
+2026-05-02 17:02:26 | APP_REQUEST   | 192.168.1.15 | sara /login 404
+2026-05-02 17:02:31 | APP_REQUEST   | 45.33.32.156 | migo /index.html 401
+2026-05-02 17:02:37 | APP_REQUEST   | 203.0.113.42 | migo /dashboard 404
+2026-05-02 17:02:42 | APP_REQUEST   | 45.33.32.156 | ahmed /login 200
+2026-05-02 17:02:47 | APP_REQUEST   | 45.33.32.156 | migo /login 403
+2026-05-02 17:02:52 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 200
+2026-05-02 17:02:57 | APP_REQUEST   | 203.0.113.42 | root /home 200
+2026-05-02 17:03:02 | APP_REQUEST   | 203.0.113.42 | migo /etc/passwd 401
+2026-05-02 17:03:07 | APP_REQUEST   | 10.0.0.5 | sara /etc/passwd 403
+2026-05-02 17:03:12 | APP_REQUEST   | 203.0.113.42 | ahmed /admin 200
+2026-05-02 17:03:17 | APP_REQUEST   | 45.33.32.156 | - /etc/passwd 404
+2026-05-02 17:03:22 | APP_REQUEST   | 192.168.1.10 | ahmed /home 403
+2026-05-02 17:03:27 | APP_REQUEST   | 45.33.32.156 | sara /index.html 404
+2026-05-02 17:03:32 | APP_REQUEST   | 192.168.1.10 | basmala /home 200
+2026-05-02 17:03:37 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 404
+2026-05-02 17:03:42 | APP_REQUEST   | 45.33.32.156 | root /index.html 403
+2026-05-02 17:03:47 | APP_REQUEST   | 192.168.1.10 | root /about 401
+2026-05-02 17:03:52 | APP_REQUEST   | 192.168.1.10 | root /etc/passwd 200
+2026-05-02 17:03:57 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 200
+2026-05-02 17:04:02 | APP_REQUEST   | 192.168.1.15 | ahmed /home 404
+2026-05-02 17:04:07 | APP_REQUEST   | 192.168.1.10 | migo /about 200
+2026-05-02 17:04:12 | APP_REQUEST   | 192.168.1.10 | root /index.html 404
+2026-05-02 17:04:17 | APP_REQUEST   | 10.0.0.5 | basmala /admin 200
+2026-05-02 17:04:22 | APP_REQUEST   | 10.0.0.5 | migo /home 403
+2026-05-02 17:04:27 | APP_REQUEST   | 10.0.0.5 | ahmed /about 200
+2026-05-02 17:04:32 | APP_REQUEST   | 10.0.0.5 | migo /dashboard 200
+2026-05-02 17:04:37 | APP_REQUEST   | 203.0.113.42 | sara /admin 403
+2026-05-02 17:04:42 | APP_REQUEST   | 10.0.0.5 | sara /etc/passwd 403
+2026-05-02 17:04:47 | APP_REQUEST   | 10.0.0.5 | - /home 200
+2026-05-02 17:04:52 | APP_REQUEST   | 203.0.113.42 | sara /login 404
+2026-05-02 17:04:57 | APP_REQUEST   | 192.168.1.15 | root /etc/passwd 403
+2026-05-02 17:05:02 | APP_REQUEST   | 203.0.113.42 | ahmed /etc/passwd 404
+2026-05-02 17:05:07 | APP_REQUEST   | 45.33.32.156 | migo /login 404
+2026-05-02 17:05:12 | APP_REQUEST   | 10.0.0.5 | ahmed /dashboard 403
+2026-05-02 17:05:17 | APP_REQUEST   | 10.0.0.5 | ahmed /etc/passwd 200
+2026-05-02 17:05:22 | APP_REQUEST   | 192.168.1.15 | - /login 200
+2026-05-02 17:05:27 | APP_REQUEST   | 203.0.113.42 | basmala /admin 403
+2026-05-02 17:05:32 | APP_REQUEST   | 45.33.32.156 | basmala /index.html 200
+2026-05-02 17:05:37 | APP_REQUEST   | 203.0.113.42 | basmala /home 200
+2026-05-02 17:05:42 | APP_REQUEST   | 10.0.0.5 | - /admin 200
+2026-05-02 17:05:47 | APP_REQUEST   | 10.0.0.5 | root /login 403
+2026-05-02 17:05:52 | APP_REQUEST   | 45.33.32.156 | - /login 404
+2026-05-02 17:05:57 | APP_REQUEST   | 192.168.1.15 | ahmed /login 403
+2026-05-02 17:06:02 | APP_REQUEST   | 10.0.0.5 | migo /login 200
+2026-05-02 17:06:07 | APP_REQUEST   | 45.33.32.156 | root /about 404
+2026-05-02 17:06:12 | APP_REQUEST   | 192.168.1.15 | basmala /admin 403
+2026-05-02 17:06:17 | APP_REQUEST   | 192.168.1.15 | migo /home 403
+2026-05-02 17:06:22 | APP_REQUEST   | 45.33.32.156 | ahmed /login 403
+2026-05-02 17:06:27 | APP_REQUEST   | 203.0.113.42 | basmala /index.html 403
+2026-05-02 17:06:32 | APP_REQUEST   | 45.33.32.156 | ahmed /about 401
+2026-05-02 17:06:37 | APP_REQUEST   | 10.0.0.5 | basmala /dashboard 200
+2026-05-02 17:06:42 | APP_REQUEST   | 45.33.32.156 | - /about 403
+2026-05-02 17:06:47 | APP_REQUEST   | 10.0.0.5 | root /index.html 200
+2026-05-02 17:06:52 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 200
+2026-05-02 17:06:57 | APP_REQUEST   | 45.33.32.156 | sara /dashboard 403
+2026-05-02 17:07:02 | APP_REQUEST   | 192.168.1.10 | migo /etc/passwd 200
+2026-05-02 17:07:07 | APP_REQUEST   | 45.33.32.156 | basmala /about 200
+2026-05-02 17:07:12 | APP_REQUEST   | 203.0.113.42 | basmala /admin 200
+2026-05-02 17:07:17 | APP_REQUEST   | 192.168.1.10 | migo /dashboard 404
+2026-05-02 17:07:22 | APP_REQUEST   | 203.0.113.42 | basmala /home 404
+2026-05-02 17:07:27 | APP_REQUEST   | 45.33.32.156 | ahmed /home 200
+2026-05-02 17:07:32 | APP_REQUEST   | 45.33.32.156 | root /login 200
+2026-05-02 17:07:37 | APP_REQUEST   | 192.168.1.15 | migo /index.html 403
+2026-05-02 17:07:42 | APP_REQUEST   | 10.0.0.5 | root /index.html 404
+2026-05-09 01:15:33 | FAILED_LOGIN  | 45.33.32.156 | hacker
+2026-05-09 02:30:45 | FAILED_LOGIN  | 203.0.113.42 | root
+2026-05-09 03:15:00 | SUCCESS_LOGIN | 192.168.1.10 | ahmed
+2026-05-09 04:45:22 | FAILED_LOGIN  | 10.0.0.5 | admin
+2026-05-10 00:30:11 | FAILED_LOGIN  | 45.33.32.156 | test
+2026-05-10 02:15:44 | SUCCESS_LOGIN | 192.168.1.15 | sara
+2026-05-08 14:22:11 | FAILED_LOGIN  | 172.16.0.5 | guest
+2026-05-08 14:23:05 | FAILED_LOGIN  | 172.16.0.5 | guest

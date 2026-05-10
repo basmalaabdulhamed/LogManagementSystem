@@ -1,0 +1,42 @@
+══════════════════════════════════════════════
+         DAILY SECURITY REPORT
+         Custom Log Management and Analysis System
+         Server  : localhost
+         Date    : 2026-05-10  |  03:30 PM
+         Threats : 15 detected
+══════════════════════════════════════════════
+
+── LOG SUMMARY ───────────────────────────────
+  Total Events Collected : 1226
+  Failed Login Attempts  : 22
+  Successful Logins      : 8
+
+── THREAT DETAILS ────────────────────────────
+
+🔴 HIGH THREATS (5):
+  [HIGH]   IP: 203.0.113.42
+  [HIGH]   IP: 192.168.1.10
+  [HIGH]   IP: 10.0.0.5
+  [HIGH]   IP: 192.168.1.15
+  [HIGH]   IP: 45.33.32.156
+→ Recommendation: Block this IP immediately
+
+🟡 MEDIUM THREATS (9):
+  [MEDIUM] IP: 45.33.32.156
+  [MEDIUM] IP: 203.0.113.42
+  [MEDIUM] IP: 10.0.0.5
+  [MEDIUM] IP:  45.33.32.156 
+  [MEDIUM] IP:  203.0.113.42 
+  [MEDIUM] IP:  192.168.1.10 
+  [MEDIUM] IP:  10.0.0.5 
+  [MEDIUM] IP:  45.33.32.156 
+  [MEDIUM] IP:  192.168.1.15 
+→ Recommendation: Monitor and Investigate
+
+🟢 LOW THREATS (1):
+  [LOW]    IP: 172.16.0.5
+→ Recommendation: Log and Watch
+
+══════════════════════════════════════════════
+SUMMARY: HIGH: 5 | MEDIUM: 9 | LOW: 1
+══════════════════════════════════════════════
